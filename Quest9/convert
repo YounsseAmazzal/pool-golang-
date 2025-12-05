@@ -1,0 +1,12 @@
+package main
+
+func convert(a []rune) int {
+	runes := []rune{}
+	for _, char := range a {
+		runes += rune(char/10 + '0')
+	}
+}
+func main() {
+	runes := []rune{'1', '2', '3'}
+	convert(runes)
+}

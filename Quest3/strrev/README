@@ -1,0 +1,21 @@
+package main
+
+import (
+	"fmt"
+	"piscine"
+)
+
+func main() {
+	s := "Hello World!"
+	s = piscine.StrRev(s)
+	fmt.Println(s)
+}
+```
+
+And its output :
+
+```console
+$ go run .
+!dlroW olleH
+$
+```

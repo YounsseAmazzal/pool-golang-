@@ -1,0 +1,2 @@
+This repository contains the monthly exercises that introduced me to the programming world during the Zone01 pool.
+Honestly, I’m proud of myself for completing this journey—it taught me a lot, helped me explore many new technologies, and allowed me to meet great colleagues along the way
